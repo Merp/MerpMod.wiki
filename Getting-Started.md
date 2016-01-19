@@ -2,7 +2,7 @@
 
 ***
 
-There are four major elements to the development environment; IDA, HEW, MSVS(SharpTune), GIT, and a text/hex editor. Unfortunately, HEW is windows only, so you'll have to install windows :-1: 
+There are four major elements to the development environment; IDA, GIT, Text/Hex Editor, HEW/GNUSH, MSVS, SharpTune, and SubaruDefs. Unfortunately, HEW is windows only, so you'll have to install windows :-1: 
 
 
 ## IDA
@@ -24,16 +24,25 @@ Used to edit definition files, hex files, etc. NP++ is FOSS, SublimText is $ware
 
 [NotePad++](https://notepad-plus-plus.org/) with [hex editor plugin](http://sourceforge.net/projects/npp-plugins/files/Hex%20Editor/) and/or [SublimeText](www.sublimetext.com)
 
-## HEW
+## HEW/GNUSH
 
-Used for editing and debugging the actual MerpMod firmware code. Unsupported Freeware.
+Used for editing and debugging the actual MerpMod firmware code. HEW is Unsupported Freeware, GNUSH is FOSS.
 
 Visit [KPIT GNU Tools](http://www.kpitgnutools.com/) to obtain HEW (High Performance Embedded workshop) and the GNUSH toolchain. Install is straightforward, start with HEW, makes sure the installers are in the same directory and it installs GNUSH from the HEW install. If you screw it up, you should be able to tell the GNUSH installer to integrate with HEW automatically.
 
-## MSVS (SharpTune)
+## MSVS 
 
 Used for editing and debugging SharpTune. Freeware with some FOSS components.
+Visit [Visual Studio](https://www.visualstudio.com) to obtain Microsoft Visual Studio 2015 Community. 
 
-SharpTune is a vital component of the MerpMod build process and it can be very helpful to debug SharpTune in the middle of a build.
+## SHARPTUNE
 
-Visit [Visual Studio](https://www.visualstudio.com) to obtain Microsoft Visual Studio 2015 Community. Clone the [SharpTune repo](https://github.com/Merp/SharpTune).
+SharpTune is a vital component of the MerpMod build process and it can be very helpful to debug SharpTune in the middle of a build. SharpTune is FOSS. 
+
+Clone the [SharpTune repo](https://github.com/Merp/SharpTune).
+
+##SUBARUDEFS
+
+SubaruDefs is a git repo of all available subaru definitions.
+
+Clone the [SubaruDefs repo)(https://github.com/Merp/SubaruDefs).
