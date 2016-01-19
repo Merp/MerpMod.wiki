@@ -8,7 +8,7 @@ There are four major elements to the development environment; IDA, HEW, MSVS, GI
 ## IDA
 
 Visit [Hex Rays](http://www.hex-rays.com) to obtain IDA-Pro Advanced (prepare your wallet). 
-Add the latest helper files from DefinitionTools (TODO ADD LINK)
+Add the latest helper files from the [DefinitionTools repo](https://github.com/Merp/DefinitionTools)
 
 ## HEW
 
@@ -20,7 +20,7 @@ Visit [Visual Studio](https://www.visualstudio.com) to obtain Microsoft Visual S
 
 ## GIT
 
-Visit [Git Scm](https://www.git-scm.com/downloads) to obtain Git For Windows. Default settings should do. DO NOT change the line ending setting unless you have a good reason to. (TODO ADD GIT WIKI PAGE)
+Visit [Git Scm](https://www.git-scm.com/downloads) to obtain Git For Windows. Default settings should do. DO NOT change the line ending setting unless you have a good reason to. Whatever you do, don't ever, under any circumstances, merge commit. This project uses a rebase workflow.
 
 ## Text/Hex Editor
 
