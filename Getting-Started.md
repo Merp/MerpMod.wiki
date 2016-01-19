@@ -20,7 +20,7 @@ Visit [Git Scm](https://www.git-scm.com/downloads) to obtain Git For Windows. De
 
 ## Text/Hex Editor
 
-Used to edit definition files, hex files, etc. NP++ is FOSS, SublimText is $ware
+Used to edit definition files, hex files, etc. NotePad++ is FOSS, SublimText is $ware
 
 [NotePad++](https://notepad-plus-plus.org/) with [hex editor plugin](http://sourceforge.net/projects/npp-plugins/files/Hex%20Editor/) and/or [SublimeText](www.sublimetext.com)
 
