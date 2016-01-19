@@ -7,7 +7,7 @@ There are four major elements to the development environment; IDA, HEW, MSVS(Sha
 
 ## IDA
 
-Used for disassembly and analysis of ROM binaries to produce metadata used in MerpMod. Very expensive.
+Used for disassembly and analysis of ROM binaries to produce metadata used in MerpMod. $$$$$$$ware
 
 Visit [Hex Rays](http://www.hex-rays.com) to obtain IDA-Pro Advanced (prepare your wallet). 
 Add the latest helper files from the [DefinitionTools repo](https://github.com/Merp/DefinitionTools).
